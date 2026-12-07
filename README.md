@@ -1,4 +1,4 @@
-# Consumer AI Hardware 2-Year True Ownership Cost Dataset (v1.1.0)
+# Consumer AI Hardware 2-Year True Ownership Cost Dataset (v1.2.0)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Canonical Source](https://img.shields.io/badge/Canonical-aihardwaredb.com%2Fdata%2F-0ea5e9)](https://aihardwaredb.com/data/)
@@ -9,7 +9,7 @@
 
 ## Overview
 
-This repository mirrors the open, document-verified **AIHardwareDB v1.1.0 dataset** covering **34 personal consumer AI wearables** across AI voice recorders, wearable pendants, smart rings, AI glasses, translation earbuds, companion robots, and discontinued/bricked wearables (explicitly excluding desktop GPU boxes or cloud compute servers) (**8 deep-audited models** with live review pages + **26 spec-indexed models**).
+This repository mirrors the open, document-verified **AIHardwareDB v1.2.0 dataset** covering **37 personal consumer AI wearables** across AI voice recorders, wearable pendants, smart rings, AI glasses, translation earbuds, companion robots, and discontinued/bricked wearables (explicitly excluding desktop GPU boxes or cloud compute servers) (**10 deep-audited models** with live review pages + **27 spec-indexed models**).
 
 Every active device is measured against one reproducible ownership formula:
 
@@ -23,16 +23,16 @@ Discontinued and cloud-shutdown devices (such as **Humane AI Pin** and **Limitle
 
 | File | Format | Canonical Live URL |
 |---|---|---|
-| [`v1/hardware.csv`](./v1/hardware.csv) | CSV (34 rows, 31 fields) | `https://aihardwaredb.com/data/v1/hardware.csv` |
+| [`v1/hardware.csv`](./v1/hardware.csv) | CSV (37 rows, 33 fields) | `https://aihardwaredb.com/data/v1/hardware.csv` |
 | [`v1/hardware.json`](./v1/hardware.json) | Structured JSON | `https://aihardwaredb.com/data/v1/hardware.json` |
 | [`v1/schema.json`](./v1/schema.json) | JSON Schema (Draft 2020-12) | `https://aihardwaredb.com/data/v1/schema.json` |
 
-## Highlighted Deep-Audited Wave 1 Devices (Verified 2026-11-22)
+## Highlighted Deep-Audited Wave 1 Devices (Verified 2026-12-07)
 
 | Device | Hardware MSRP | 24-Mo Free/Min | 24-Mo Annual Pro | 24-Mo Unlimited | Local Storage | Deep Audit Page |
 |---|---:|---:|---:|---:|---|---|
 | **Plaud Note** | $159 | $159 | $359 | $639 | 64GB flash | [Audit](https://aihardwaredb.com/devices/plaud-note/) |
-| **Plaud Note Pro** | $189 | $189 | $389 | $669 | 64GB flash | [Audit](https://aihardwaredb.com/devices/plaud-note-pro/) |
+| **Plaud Note Pro** | $179 | $179 | $379 | $659 | 64GB flash | [Audit](https://aihardwaredb.com/devices/plaud-note-pro/) |
 | **Plaud NotePin** | $159 | $159 | $359 | $639 | 64GB flash | [Audit](https://aihardwaredb.com/devices/plaud-notepin/) |
 | **Pocket AI (HeyPocket)** | $129 | $129 | $609 | $609 | 64GB flash | [Audit](https://aihardwaredb.com/devices/pocket-ai-recorder/) |
 | **Omi (Based Hardware)** | $129 | $129 | $129 (BYOK) | $669 | BLE + SD/BYOK | [Audit](https://aihardwaredb.com/devices/omi-pendant/) |
@@ -58,7 +58,7 @@ Discontinued and cloud-shutdown devices (such as **Humane AI Pin** and **Limitle
 
 **APA / Editorial:**
 ```text
-AIHardwareDB. (2026). Consumer AI Hardware 2-Year True Cost Dataset (Version 1.1.0) [Data set]. Verified 2026-11-22. https://aihardwaredb.com/data/
+AIHardwareDB. (2026). Consumer AI Hardware 2-Year True Cost Dataset (Version 1.1.0) [Data set]. Verified 2026-12-07. https://aihardwaredb.com/data/
 ```
 
 **BibTeX:**
@@ -68,7 +68,7 @@ AIHardwareDB. (2026). Consumer AI Hardware 2-Year True Cost Dataset (Version 1.1
   title     = {2026 Consumer AI Hardware 2-Year True Cost Dataset},
   year      = {2026},
   version   = {1.1.0},
-  note      = {Verified 2026-11-22; CC BY 4.0},
+  note      = {Verified 2026-12-07; CC BY 4.0},
   url       = {https://aihardwaredb.com/data/}
 }
 ```

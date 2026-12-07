@@ -1,8 +1,70 @@
 {
   "schemaVersion": "1.0.0",
-  "lastAuditDate": "2026-11-23",
+  "lastAuditDate": "2026-12-07",
   "windowDays": 30,
   "entries": [
+    {
+      "date": "2026-12-07",
+      "scope": "Weekly Official Store Audit (Wave 1 Recorders + Smart Rings + Plaud One Pre-Order)",
+      "affectedSlugs": [
+        "plaud-note-pro",
+        "pocket-ai-recorder",
+        "anker-soundcore-work",
+        "switchbot-ai-mindclip",
+        "mobvoi-ticnote",
+        "ringconn-gen-2",
+        "samsung-galaxy-ring",
+        "plaud-one"
+      ],
+      "changed": true,
+      "status": "Updated · Plaud Note Pro $179 MSRP + Holiday Promos + Plaud One Indexed",
+      "delta": "Plaud Note Pro official regular MSRP lowered from $189 to $179 (Flow Edition; 24-mo Pro now $379, Unlimited $659). Recorded verified holiday promos: Pocket AI $99 (50% off $199 MSRP), RingConn Gen 2 $224.25 ($299 MSRP), Anker Soundcore Work $109.99 ($159.99 MSRP), SwitchBot MindClip $102 ($119.99 MSRP), and TicNote $119.99 through 2026-12-12. Added pre-order Plaud One ($229 pre-order / $249 MSRP) to /data/ and noted Samsung Galaxy Ring US temporary out-of-stock status.",
+      "sources": "plaud.ai, heypocket.com, soundcore.com, switch-bot.com, ticnote.ai, ringconn.com, samsung.com"
+    },
+    {
+      "date": "2026-12-01",
+      "scope": "Plaud Wave 1 Lineup (Note, Note Pro, NotePin)",
+      "affectedSlugs": [
+        "plaud-note",
+        "plaud-note-pro",
+        "plaud-notepin"
+      ],
+      "changed": false,
+      "status": "Verified · Retired Expired Black Friday Promo Banner",
+      "delta": "Audited plaud.ai live on 2026-12-01 during final Cyber Monday countdown (ending 2026-12-01T07:59Z / 2026-11-30 PST). Retired the expired 2026-11-30 Black Friday promo fields from Note, Note Pro, and NotePin; standard MSRP ($159 / $189 / $159) and Pro/Unlimited annual plans ($99.99/yr, $239.99/yr) remain unchanged.",
+      "sources": "plaud.ai product pages"
+    },
+    {
+      "date": "2026-11-29",
+      "scope": "Dataset v1.2.0 Spec & Formula Audit (Viaim RecDot, Violoop, Even Realities G1)",
+      "affectedSlugs": [
+        "viaim-recdot",
+        "violoop",
+        "even-realities-g1"
+      ],
+      "changed": true,
+      "status": "Updated · Schema v1.2.0",
+      "delta": "Corrected Viaim RecDot 24-month Annual Pro total to $440 ($200 + 24 × $9.99/mo; Free/Min remains $200), updated Violoop vendor-rated weight to 450g (90 × 92 × 80 mm), recorded Even Realities G1 direct sales discontinuation effective 2026-09-15 (existing devices & app supported through June 2029), and aligned schema.json with all 33 exported device fields.",
+      "sources": "Official vendor specs & support notices"
+    },
+    {
+      "date": "2026-11-29",
+      "scope": "Wave 1 (8 live AI voice recorders & pendants)",
+      "affectedSlugs": [
+        "plaud-note",
+        "plaud-note-pro",
+        "plaud-notepin",
+        "pocket-ai-recorder",
+        "omi-pendant",
+        "anker-soundcore-work",
+        "switchbot-ai-mindclip",
+        "mobvoi-ticnote"
+      ],
+      "changed": false,
+      "status": "Verified · No MSRP/Tier Change (Black Friday Promos Noted)",
+      "delta": "Weekly official store audit (plaud.ai, heypocket.com, omi.me, soundcore.com, switch-bot.com, ticnote.com) confirmed all 8 standard hardware MSRPs and Pro/Unlimited subscription plans match baseline. Seasonal Plaud Black Friday promos ($126.99 Note/NotePin, $149.99 Note Pro) run through 2026-11-30 (tracked via promoEndsAt; VERIFIED_DATE baseline retained at 2026-11-22).",
+      "sources": "Official vendor stores"
+    },
     {
       "date": "2026-11-23",
       "scope": "Wave 1 (8 live AI voice recorders & pendants)",
