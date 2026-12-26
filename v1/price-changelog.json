@@ -1,8 +1,124 @@
 {
   "schemaVersion": "1.0.0",
-  "lastAuditDate": "2026-12-07",
+  "lastAuditDate": "2026-12-26",
   "windowDays": 30,
   "entries": [
+    {
+      "date": "2026-12-26",
+      "scope": "Holiday Sale Countdown & Stock Verification (SwitchBot MindClip + Mobvoi TicNote)",
+      "affectedSlugs": [
+        "switchbot-ai-mindclip",
+        "mobvoi-ticnote"
+      ],
+      "changed": false,
+      "status": "Verified · SwitchBot $80.40 & TicNote $119.99 Extended Through Dec 26 Cutoff (Baseline MSRPs Unchanged)",
+      "delta": "Live storefront check on Dec 26: SwitchBot AI MindClip remains $80.40 (-33% off $119.99 MSRP) on switch-bot.com with final Dec 26 US countdown active. Mobvoi TicNote $119.99 Christmas Sale rolled into Dec 26 on ticnote.ai (promo card currently marked Out of stock; standard $159.99 MSRP and 600 free mins/month unchanged). Noted new TicNote Watch ($179.99 sale / $249 MSRP) and TicNote Pods ($189.99–$209.99) on ticnote.ai for watchlist monitoring. Baseline 24-month SSOT figures unchanged.",
+      "deviceDeltas": {
+        "switchbot-ai-mindclip": "Confirmed $80.40 Christmas Sale (-33% off $119.99 MSRP) still live in final Dec 26 countdown on switch-bot.com.",
+        "mobvoi-ticnote": "Confirmed $119.99 Christmas Sale rolled to Dec 26 on ticnote.ai (showing Out of stock on promo card; $159.99 standard MSRP & 600 free mins/mo unchanged)."
+      },
+      "sources": "switch-bot.com, ticnote.ai"
+    },
+    {
+      "date": "2026-12-22",
+      "scope": "Inbound Submission Audit (ORB Touch Watch Pre-Order Watchlist)",
+      "affectedSlugs": [],
+      "changed": false,
+      "status": "Watchlisted · ORB Touch Watch ($299 Early Bird / $399 MSRP; $0 Free or $99/yr Pro)",
+      "delta": "Independently verified ORB Touch Watch pricing and pre-order terms on orbai.ai/touch and orbai.ai/touch/purchase/terms. Logged into the separate Pre-Order Watchlist on /data/ ($299 early-bird / $399 regular MSRP, paid in full; free Touch Agentic tier up to 1,000 prompts & 200 min notes/mo; optional Pro $9.99/mo or $99/yr; Batch 1 est. Mar 31, 2027, Batch 2 Jun 30, 2027; pre-orders are final unless batch deadline is missed). Excluded from active in-stock 24-month retail averages until shipping begins.",
+      "deviceDeltas": {},
+      "sources": "orbai.ai"
+    },
+    {
+      "date": "2026-12-21",
+      "scope": "Inbound Submission Audits (OneMira C1 Indexed + Vey Numi Pre-Order Watchlist)",
+      "affectedSlugs": [
+        "onemira-c1"
+      ],
+      "changed": true,
+      "status": "Added · OneMira C1 ($129 MSRP / $84 Holiday Offer, $0/mo); Vey Numi Logged to Pre-Order Watchlist",
+      "delta": "Independently verified two manufacturer submissions against official store and terms pages. Indexed OneMira C1 (32GB/64GB in-stock standalone recorder, 85g aluminum, no Wi-Fi chip, $129 MSRP / $84 Holiday Offer through Dec 31, $0/mo local desktop AI -> $129 over 24 months) into /data/ and /filters/no-subscription/ (dataset row only, no standalone detail URL). Logged Vey Numi (USB-C home AI companion, $299 pre-order incl. month 1 + $49/mo mandatory thereafter; initial Terms of Sale did not list a ship date—updated 2026-12-21 after vendor follow-up to note estimated late Q1 / early Q2 2027 first shipments in the Pre-Order Watchlist above) into a separate Pre-Order Watchlist block on /data/ without mixing it into active in-stock 24-month cost comparisons.",
+      "deviceDeltas": {
+        "onemira-c1": "Added to rolling dataset (v1.2.0): $129 MSRP ($84 Holiday Offer through Dec 31, 2026), $0/mo local desktop transcription, 85g, 45h battery, Markdown/Word/PDF/WAV export."
+      },
+      "sources": "onemira.com, veynumi.com"
+    },
+    {
+      "date": "2026-12-21",
+      "scope": "Monday Official Store Audit (13 Active Recorders/Rings + Wave 3 Earbuds Baseline)",
+      "affectedSlugs": [
+        "plaud-note",
+        "plaud-note-pro",
+        "plaud-notepin",
+        "plaud-one",
+        "switchbot-ai-mindclip",
+        "anker-soundcore-work",
+        "ringconn-gen-2",
+        "timekettle-w4-pro",
+        "viaim-recdot"
+      ],
+      "changed": true,
+      "status": "Updated · Plaud Holiday Sale Ended, SwitchBot Rolled to Dec 26, Viaim RecDot $229 / $389 Pro",
+      "delta": "Audited all 13 active models plus Wave 3 AI earbuds. Plaud Holiday Sale ended on plaud.ai (Note/NotePin restored to $159, Note Pro to $179; Plaud One live at $229 Buy Now). SwitchBot MindClip $80.40 extended through Dec 26; Anker Soundcore Work $109.99 ends Dec 21; RingConn Gen 2 stays $224.25 promo ($299 MSRP) while RingConn Gen 3 launched at $349. Wave 3 earbuds verified: Timekettle W4 Pro $359.20 Holiday Sale through Dec 31 ($449 MSRP, $0/mo), and Viaim RecDot official MSRP updated from $200 to $229 (15% off through Dec 31) with Annual Pro at $79.99/yr ($389 24-mo Pro total).",
+      "deviceDeltas": {
+        "plaud-note": "Holiday Sale ($126.99) ended on plaud.ai; restored regular $159.00 MSRP ($359/24m Pro).",
+        "plaud-note-pro": "Holiday Sale ($151.99) ended on plaud.ai; restored regular $179.00 Flow Edition MSRP ($379/24m Pro).",
+        "plaud-notepin": "Holiday Sale ($126.99) ended on plaud.ai; restored regular $159.00 MSRP ($359/24m Pro).",
+        "plaud-one": "Confirmed live Buy Now price at $229.00 ($249.00 MSRP) on plaud.ai.",
+        "switchbot-ai-mindclip": "Christmas Sale $80.40 (-33% off $119.99 MSRP) extended through Dec 26.",
+        "anker-soundcore-work": "Confirmed $109.99 Christmas Gift Guide deal ends Dec 21 ($159.99 MSRP).",
+        "ringconn-gen-2": "Confirmed $224.25 Holiday Sale ($299.00 MSRP) while RingConn Gen 3 ($349.00) is now live on ringconn.com.",
+        "timekettle-w4-pro": "Verified $449.00 regular MSRP and $359.20 Holiday Sale (20% off through Dec 31; $0/mo mandatory sub).",
+        "viaim-recdot": "Updated official MSRP from $200 to $229.00 on store.viaim.ai (15% off Holiday Sale through Dec 31) and Annual Pro to $79.99/yr ($389 24-mo Pro total; $549 Ultra)."
+      },
+      "sources": "plaud.ai, switch-bot.com, soundcore.com, heypocket.com, omi.me, ticnote.ai, ouraring.com, ringconn.com, ultrahuman.com, samsung.com, timekettle.co, store.viaim.ai"
+    },
+    {
+      "date": "2026-12-14",
+      "scope": "Weekly Official Store Audit (Wave 1 Recorders + Wave 2 Smart Rings + Ultrahuman Ring PRO Notice)",
+      "affectedSlugs": [
+        "plaud-note",
+        "plaud-note-pro",
+        "plaud-notepin",
+        "plaud-one",
+        "switchbot-ai-mindclip",
+        "anker-soundcore-work",
+        "mobvoi-ticnote",
+        "pocket-ai-recorder",
+        "omi-pendant",
+        "oura-ring-4",
+        "ringconn-gen-2",
+        "ultrahuman-ring-air",
+        "samsung-galaxy-ring"
+      ],
+      "changed": true,
+      "status": "Updated · SwitchBot $80.40 Promo, Plaud Holiday Sale & Ultrahuman Ring PRO US Transition",
+      "delta": "Verified all 13 active models across official vendor stores. Regular MSRPs and 24-mo subscription plans remain unchanged. Promo updates: SwitchBot MindClip dropped to $80.40 (-33% Christmas Early Bird through ~Dec 16); Plaud Holiday Sale active at $126.99 (Note/NotePin) and $151.99 (Note Pro); Anker Soundcore Work $109.99 runs through Dec 21; TicNote $119.99 runs through Dec 25. Smart Rings: Ultrahuman US /ring/buy/us/ now directs to Ultrahuman Ring PRO ($299 Holiday Sale / $479 MSRP, $0/mo core) while Samsung Galaxy Ring remains sold out on Samsung US.",
+      "deviceDeltas": {
+        "switchbot-ai-mindclip": "Promo dropped from $102.00 to $80.40 (-33% Christmas Early Bird through ~2026-12-16; $119.99 MSRP unchanged).",
+        "plaud-note": "Recorded active Holiday Sale at $126.99 (-20% off $159.00 MSRP; $359/24m Pro unchanged).",
+        "plaud-note-pro": "Recorded active Holiday Sale at $151.99 (-15% off $179.00 regular MSRP; $379/24m Pro unchanged).",
+        "plaud-notepin": "Recorded active Holiday Sale at $126.99 (-20% off $159.00 MSRP; $359/24m Pro unchanged).",
+        "anker-soundcore-work": "Confirmed $109.99 Christmas Gift Guide deal ends Dec 21 ($159.99 MSRP unchanged).",
+        "ultrahuman-ring-air": "Flagged Ultrahuman US direct storefront shift to Ultrahuman Ring PRO ($299 Holiday Sale / $479 MSRP); Ring AIR $349 benchmark retained.",
+        "samsung-galaxy-ring": "Confirmed Samsung US direct store remains sold out ($399.99 MSRP & $0/mo retained)."
+      },
+      "sources": "plaud.ai, heypocket.com, omi.me, soundcore.com, switch-bot.com, ticnote.com, ouraring.com, ringconn.com, ultrahuman.com, samsung.com"
+    },
+    {
+      "date": "2026-12-13",
+      "scope": "Mobvoi TicNote Promo Expiry Verification (ticnote.ai & ticnote.com)",
+      "affectedSlugs": [
+        "mobvoi-ticnote"
+      ],
+      "changed": false,
+      "status": "Verified · Cyber Monday Rolled Into Christmas Sale (Dec 7–25)",
+      "delta": "Verified ticnote.com/en/pricing ($159.99 standard MSRP & 600 free mins/mo unchanged) and ticnote.ai live on 2026-12-13 after the 2026-12-12 Cyber Monday expiry. TicNote rolled the $119.99 deal into a Christmas Sale running Dec 7–Dec 25 (with Gray/Gold variant availability flagged for buyers to verify on checkout). Baseline $160 HW / $328 24-mo Pro SSOT unchanged.",
+      "deviceDeltas": {
+        "mobvoi-ticnote": "Retired 2026-12-12 Cyber Monday label; updated active promo window to Christmas Sale Dec 7–25 ($119.99 on ticnote.ai; standard $159.99 MSRP unchanged)."
+      },
+      "sources": "ticnote.com/en/pricing, ticnote.ai"
+    },
     {
       "date": "2026-12-07",
       "scope": "Weekly Official Store Audit (Wave 1 Recorders + Smart Rings + Plaud One Pre-Order)",
@@ -19,6 +135,16 @@
       "changed": true,
       "status": "Updated · Plaud Note Pro $179 MSRP + Holiday Promos + Plaud One Indexed",
       "delta": "Plaud Note Pro official regular MSRP lowered from $189 to $179 (Flow Edition; 24-mo Pro now $379, Unlimited $659). Recorded verified holiday promos: Pocket AI $99 (50% off $199 MSRP), RingConn Gen 2 $224.25 ($299 MSRP), Anker Soundcore Work $109.99 ($159.99 MSRP), SwitchBot MindClip $102 ($119.99 MSRP), and TicNote $119.99 through 2026-12-12. Added pre-order Plaud One ($229 pre-order / $249 MSRP) to /data/ and noted Samsung Galaxy Ring US temporary out-of-stock status.",
+      "deviceDeltas": {
+        "plaud-note-pro": "Plaud Note Pro regular MSRP lowered from $189 to $179 (Flow Edition; 24-mo Pro now $379, Unlimited $659).",
+        "pocket-ai-recorder": "Recorded verified Pocket AI $99 Holiday Sale promo (regular 24-mo MSRP baseline unchanged).",
+        "anker-soundcore-work": "Recorded verified Anker Soundcore Work $109.99 holiday promo ($159.99 MSRP unchanged).",
+        "switchbot-ai-mindclip": "Recorded verified SwitchBot MindClip $102 holiday promo ($119.99 MSRP unchanged).",
+        "mobvoi-ticnote": "Recorded verified Mobvoi TicNote $119.99 holiday promo ($159.99 MSRP unchanged).",
+        "ringconn-gen-2": "Recorded verified RingConn Gen 2 $224.25 holiday promo ($299 MSRP & $0/mo subscription unchanged).",
+        "samsung-galaxy-ring": "Noted temporary Samsung US direct out-of-stock status ($399.99 MSRP & $0/mo unchanged).",
+        "plaud-one": "Added pre-order Plaud One ($229 pre-order / $249 MSRP) to the open dataset."
+      },
       "sources": "plaud.ai, heypocket.com, soundcore.com, switch-bot.com, ticnote.ai, ringconn.com, samsung.com"
     },
     {
