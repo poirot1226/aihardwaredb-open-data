@@ -1,8 +1,46 @@
 {
   "schemaVersion": "1.0.0",
-  "lastAuditDate": "2026-12-26",
+  "lastAuditDate": "2026-12-28",
   "windowDays": 30,
   "entries": [
+    {
+      "date": "2026-12-28",
+      "scope": "Monday Official Store Audit (Galaxy Ring Restock, Omi $109, Timekettle $449, RingConn Gen 2/3, Ultrahuman Ring PRO)",
+      "affectedSlugs": [
+        "samsung-galaxy-ring",
+        "omi-pendant",
+        "timekettle-w4-pro",
+        "ringconn-gen-2",
+        "ultrahuman-ring-air"
+      ],
+      "changed": true,
+      "status": "Updated · Samsung Galaxy Ring Back in Stock ($399.99); RingConn Gen 2 ($299) & Timekettle W4 Pro ($449) Regular MSRP; Omi $109 Homepage Promo",
+      "delta": "Monday live storefront audit across active models: Samsung Galaxy Ring returned in stock on samsung.com/us ($399.99, $0/mo); RingConn Gen 2 restored to regular $299.00 MSRP while RingConn Gen 3 runs a $309 Holiday Sale ($349 regular MSRP) through Jan 3, 2027; Timekettle W4 Pro product page reverted from $359.20 sale to regular $449.00 MSRP ($0/mo); Omi homepage shows a $109 Holiday Offer ($179 MSRP) while omi.me/pages/pricing still lists $129 (we retain $129 pricing-page baseline and note the $109 homepage checkout offer); Ultrahuman US storefront remains Ring PRO ($299 Holiday Sale vs $479 regular MSRP, $0/mo core); Plaud Note ($159), Note Pro ($179), NotePin ($159), Plaud One ($229 Buy Now), Pocket AI ($99 Holiday Sale), OneMira C1 ($84 Holiday Offer thru Dec 31), and Viaim RecDot ($229 / 15% off thru Dec 31) verified unchanged.",
+      "deviceDeltas": {
+        "samsung-galaxy-ring": "Restored to In Stock on Samsung US direct store at $399.99 MSRP ($0/mo Samsung Health).",
+        "omi-pendant": "Homepage lists $109 Holiday Offer ($179 MSRP) while omi.me/pages/pricing still lists $129 ($0/mo on-phone/BYOK; $129 pricing-page baseline retained).",
+        "timekettle-w4-pro": "Prior $359.20 Holiday Sale banner removed on timekettle.co; restored to regular $449.00 MSRP ($0/mo mandatory fee).",
+        "ringconn-gen-2": "Prior $224.25 Holiday Sale ended; restored to $299.00 regular MSRP ($0/mo) alongside RingConn Gen 3 at $309 sale / $349 regular through Jan 3, 2027.",
+        "ultrahuman-ring-air": "Re-verified US storefront directs to Ultrahuman Ring PRO ($299 Holiday Sale vs $479 regular MSRP, $0/mo core; Ring AIR $349 benchmark retained)."
+      },
+      "sources": "samsung.com, omi.me, timekettle.co, ringconn.com, ultrahuman.com, plaud.ai, heypocket.com, store.viaim.ai, onemira.com"
+    },
+    {
+      "date": "2026-12-27",
+      "scope": "Post-Dec 26 Holiday Promo Expiration Audit (SwitchBot MindClip + Mobvoi TicNote)",
+      "affectedSlugs": [
+        "switchbot-ai-mindclip",
+        "mobvoi-ticnote"
+      ],
+      "changed": true,
+      "status": "Updated · SwitchBot Restored to $119.99 MSRP; TicNote Dec 26 Promo Countdown Expired ($159.99 Standard)",
+      "delta": "Live storefront check on Dec 27: switch-bot.com/products/switchbot-ai-mindclip ended the $80.40 Christmas Sale and restored regular $119.99 MSRP. ticnote.ai/pages/christmas-sale countdown reached 00:00:00 with the $119.99 promo card Out of stock, while ticnote.com/en/membership lists regular $159.99 MSRP in stock with 600 free mins/month unchanged. Retired expired Dec 26 promo tags from both models; baseline 24-month MSRP totals ($120/$320 SwitchBot; $160/$328 TicNote) remain unchanged.",
+      "deviceDeltas": {
+        "switchbot-ai-mindclip": "Christmas Sale ($80.40) ended after Dec 26; switch-bot.com restored regular $119.99 MSRP ($320/24m Pro unchanged).",
+        "mobvoi-ticnote": "Christmas Sale countdown hit 00:00:00 on ticnote.ai ($119.99 promo card Out of stock); retired expired Dec 26 promo and retained $159.99 standard MSRP on ticnote.com ($160 min / $328 Pro unchanged)."
+      },
+      "sources": "switch-bot.com, ticnote.ai, ticnote.com"
+    },
     {
       "date": "2026-12-26",
       "scope": "Holiday Sale Countdown & Stock Verification (SwitchBot MindClip + Mobvoi TicNote)",
