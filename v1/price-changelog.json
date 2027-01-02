@@ -1,8 +1,26 @@
 {
   "schemaVersion": "1.0.0",
-  "lastAuditDate": "2026-12-28",
+  "lastAuditDate": "2027-01-02",
   "windowDays": 30,
   "entries": [
+    {
+      "date": "2027-01-02",
+      "scope": "Post-Dec 31 Promo Expiration & New Year Deal Audit (Viaim RecDot, OneMira C1, Anker Soundcore Work)",
+      "affectedSlugs": [
+        "viaim-recdot",
+        "onemira-c1",
+        "anker-soundcore-work"
+      ],
+      "changed": true,
+      "status": "Updated · Viaim RecDot Restored to $229 MSRP; OneMira C1 Rolled to $84 New Year Offer (Jan 31); Anker Soundcore Work $99.99 New Year Deal (Jan 10)",
+      "delta": "Live storefront verification after the Dec 31 cutoff: store.viaim.ai ended the 15% Holiday Sale on Viaim RecDot and restored regular $229.00 MSRP (600 free mins/mo, $389/24m Annual Pro, $549 Ultra unchanged); onemira.com rolled OneMira C1 from its Dec 31 Holiday Offer into a New Year Offer at $84.00 ($45 off $129.00 regular MSRP) through Jan 31, 2027 ($0/mo local desktop AI unchanged); soundcore.com dropped Anker Soundcore Work from $109.99 to a $99.99 New Year Deal ($60 off $159.99 regular MSRP through Jan 10, 2027) and now lists both 8GB and 64GB storage options alongside a $50 Typeless Pro dictation credit. Baseline regular-MSRP 24-month totals ($229/$389 Viaim; $129 OneMira; $159/$359 Anker) remain unchanged.",
+      "deviceDeltas": {
+        "viaim-recdot": "Holiday Sale ended on store.viaim.ai; restored regular $229.00 MSRP ($229 min / $389 Pro / $549 Ultra unchanged).",
+        "onemira-c1": "Rolled from Dec 31 Holiday Offer into New Year Offer at $84.00 (-$45 off $129.00 MSRP) through Jan 31, 2027 ($0/mo local desktop AI unchanged).",
+        "anker-soundcore-work": "New Year Deal lowered promo from $109.99 to $99.99 (-$60 off $159.99 MSRP) on soundcore.com through Jan 10, 2027; 64GB option and $50 Typeless credit noted ($159/$359 MSRP baseline unchanged)."
+      },
+      "sources": "store.viaim.ai, onemira.com, soundcore.com"
+    },
     {
       "date": "2026-12-28",
       "scope": "Monday Official Store Audit (Galaxy Ring Restock, Omi $109, Timekettle $449, RingConn Gen 2/3, Ultrahuman Ring PRO)",
